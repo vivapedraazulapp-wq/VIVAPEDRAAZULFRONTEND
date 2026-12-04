@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acesso - Guia de Eventos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <h1>Guia Turístico & Eventos</h1>
+    
+    <div class="tabs">
+      <button id="tabLogin" class="active" onclick="alternarAuth('login')">Entrar</button>
+      <button id="tabCadastro" onclick="alternarAuth('cadastro')">Cadastrar</button>
+    </div>
+
+    <!-- Formulário de Login -->
+    <form id="formLogin">
+      <input type="email" id="loginEmail" placeholder="Seu e-mail" required>
+      <input type="password" id="loginSenha" placeholder="Sua senha" required>
+      <button type="submit" class="btn-primary">Acessar Plataforma</button>
+    </form>
+
+    <!-- Formulário de Cadastro -->
+    <form id="formCadastro" class="hidden">
+      <input type="text" id="cadNome" placeholder="Seu nome completo" required>
+      <input type="email" id="cadEmail" placeholder="Seu e-mail" required>
+      <input type="password" id="cadSenha" placeholder="Crie uma senha" required>
+      <button type="submit" class="btn-primary">Criar Conta de Turista</button>
+    </form>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

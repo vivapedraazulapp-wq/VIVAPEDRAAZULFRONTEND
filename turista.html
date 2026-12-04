@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>O que fazer Hoje - Eventos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <h2>Descubra a Região</h2>
+    <div>
+      <span id="nomeUsuario"></span>
+      <button onclick="sair()" class="btn-logout">Sair</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Abas de Navegação -->
+    <div class="filter-tabs">
+      <button id="btnHoje" class="filter-btn active" onclick="carregarEventos('hoje')">
+        🔥 Novidades de Hoje
+      </button>
+      <button id="btnTodos" class="filter-btn" onclick="carregarEventos('todos')">
+        📅 Próximos Eventos
+      </button>
+    </div>
+
+    <div id="statusFiltro" class="status-bar"></div>
+    <section id="listaEventos" class="grid-eventos"></section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    // Inicia carregando diretamente as novidades do dia atual
+    carregarEventos('hoje');
+  </script>
+</body>
+</html>

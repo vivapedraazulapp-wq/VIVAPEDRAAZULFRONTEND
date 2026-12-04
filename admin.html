@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Admin - Publicar Evento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <h2>Painel do Administrador</h2>
+    <div>
+      <a href="turista.html" class="link-nav">Ver como Turista</a>
+      <button onclick="sair()" class="btn-logout">Sair</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card-form">
+      <h3>Publicar Novo Evento / Novidade</h3>
+      <form id="formEvento">
+        <label>Título do Evento</label>
+        <input type="text" id="titulo" placeholder="Ex: Festival Gastronômico de Inverno" required>
+
+        <label>Data do Evento</label>
+        <input type="date" id="data_evento" required>
+
+        <label>Horário</label>
+        <input type="time" id="horario" required>
+
+        <label>Local</label>
+        <input type="text" id="local" placeholder="Ex: Praça Central / Restaurante X" required>
+
+        <label>Imagem de Divulgação</label>
+        <input type="file" id="imagemInput" accept="image/*" required>
+
+        <label>Descrição</label>
+        <textarea id="descricao" rows="4" placeholder="Detalhes da programação..." required></textarea>
+
+        <button type="submit" class="btn-primary">Publicar Evento</button>
+      </form>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
